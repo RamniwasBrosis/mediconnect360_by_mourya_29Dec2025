@@ -1,0 +1,42 @@
+[35mapp/Http/Controllers/Admin/SiteSettingController.php[m[36m:[m[32m247[m[36m:[m        $siteSetting->[1;31mstripe[m_key = $request->input('[1;31mstripe[m_key');
+[35mapp/Http/Controllers/Admin/SiteSettingController.php[m[36m:[m[32m249[m[36m:[m        $siteSetting->[1;31mstripe[m_secret = $request->input('[1;31mstripe[m_secret');
+[35mapp/Http/Controllers/Admin/SiteSettingController.php[m[36m:[m[32m252[m[36m:[m        $siteSetting->is_[1;31mstripe[m_active = $request->input('is_[1;31mstripe[m_active');
+[35mapp/Http/Controllers/StripeOrderController.php[m[36m:[m[32m49[m[36m:[m    public function [1;31mstripe[mOrderForm($package_id, $new_or_upgrade)
+[35mapp/Http/Controllers/StripeOrderController.php[m[36m:[m[32m52[m[36m:[m        return view('order.pay_with_[1;31mstripe[m')
+[35mapp/Http/Controllers/StripeOrderController.php[m[36m:[m[32m64[m[36m:[m    public function [1;31mstripe[mOrderPackage(Request $request)
+[35mapp/Http/Controllers/StripeOrderController.php[m[36m:[m[32m84[m[36m:[m        Stripe::setApiKey(Config::get('[1;31mstripe[m.[1;31mstripe[m_secret'));
+[35mapp/Http/Controllers/StripeOrderController.php[m[36m:[m[32m89[m[36m:[m                        "source" => $request->input('[1;31mstripe[mToken'), // obtained with Stripe.js
+[35mapp/Http/Controllers/StripeOrderController.php[m[36m:[m[32m144[m[36m:[m        Stripe::setApiKey(Config::get('[1;31mstripe[m.[1;31mstripe[m_secret'));
+[35mapp/Http/Controllers/StripeOrderController.php[m[36m:[m[32m149[m[36m:[m                        "source" => $request->input('[1;31mstripe[mToken'), // obtained with Stripe.js
+[35mapp/Providers/CustomConfigServiceProvider.php[m[36m:[m[32m183[m[36m:[m            $this->app['config']['[1;31mstripe[m'] = [
+[35mapp/Providers/CustomConfigServiceProvider.php[m[36m:[m[32m185[m[36m:[m                '[1;31mstripe[m_key' => env('[1;31mstripe[m_key', $settings->[1;31mstripe[m_key),
+[35mapp/Providers/CustomConfigServiceProvider.php[m[36m:[m[32m187[m[36m:[m                '[1;31mstripe[m_secret' => env('[1;31mstripe[m_secret', $settings->[1;31mstripe[m_secret),
+[35mapp/Traits/ProfileCvsTrait.php[m[36m:[m[32m27[m[36m:[m        $html = '<div class="col-mid-12"><table class="table table-[1;31mstripe[md"><thead class="table-light"><tr>
+[35mapp/Traits/ProfileLanguageTrait.php[m[36m:[m[32m26[m[36m:[m        $html = '<div class="col-mid-12"><table class="table table-[1;31mstripe[md">';
+[35mapp/Traits/ProfileSkillTrait.php[m[36m:[m[32m27[m[36m:[m        $html = '<div class="col-mid-12"><table class="table table-[1;31mstripe[md">';
+[35mcomposer.json[m[36m:[m[32m33[m[36m:[m        "[1;31mstripe[m/[1;31mstripe[m-php": "^13.1",
+[35mcomposer.lock[m[36m:[m[32m5835[m[36m:[m            "name": "[1;31mstripe[m/[1;31mstripe[m-php",
+[35mcomposer.lock[m[36m:[m[32m5839[m[36m:[m                "url": "https://github.com/[1;31mstripe[m/[1;31mstripe[m-php.git",
+[35mcomposer.lock[m[36m:[m[32m5844[m[36m:[m                "url": "https://api.github.com/repos/[1;31mstripe[m/[1;31mstripe[m-php/zipball/02abb043b103766f4ed920642ae56ffdc58c7467",
+[35mcomposer.lock[m[36m:[m[32m5877[m[36m:[m                    "homepage": "https://github.com/[1;31mstripe[m/[1;31mstripe[m-php/contributors"
+[35mcomposer.lock[m[36m:[m[32m5881[m[36m:[m            "homepage": "https://[1;31mstripe[m.com/",
+[35mcomposer.lock[m[36m:[m[32m5885[m[36m:[m                "[1;31mstripe[m"
+[35mcomposer.lock[m[36m:[m[32m5888[m[36m:[m                "issues": "https://github.com/[1;31mstripe[m/[1;31mstripe[m-php/issues",
+[35mcomposer.lock[m[36m:[m[32m5889[m[36m:[m                "source": "https://github.com/[1;31mstripe[m/[1;31mstripe[m-php/tree/v13.18.0"
+[35mconfig/services.php[m[36m:[m[32m27[m[36m:[m    '[1;31mstripe[m' => [
+[35mdatabase/jobsportal.sql[m[36m:[m[32m55274[m[36m:[m  `[1;31mstripe[m_key` varchar(250) DEFAULT NULL,
+[35mdatabase/jobsportal.sql[m[36m:[m[32m55275[m[36m:[m  `[1;31mstripe[m_secret` varchar(250) DEFAULT NULL,
+[35mdatabase/jobsportal.sql[m[36m:[m[32m55282[m[36m:[m  `is_[1;31mstripe[m_active` tinyint(1) DEFAULT 1,
+[35mdatabase/jobsportal.sql[m[36m:[m[32m55319[m[36m:[mINSERT INTO `site_settings` (`id`, `site_name`, `site_slogan`, `site_logo`, `site_phone_primary`, `site_phone_secondary`, `default_country_id`, `default_currency_code`, `site_street_address`, `site_google_map`, `mail_driver`, `mail_host`, `mail_port`, `mail_from_address`, `mail_from_name`, `mail_to_address`, `mail_to_name`, `mail_encryption`, `mail_username`, `mail_password`, `mail_sendmail`, `mail_pretend`, `mailgun_domain`, `mailgun_secret`, `mandrill_secret`, `sparkpost_secret`, `ses_key`, `ses_secret`, `ses_region`, `facebook_address`, `twitter_address`, `google_plus_address`, `youtube_address`, `instagram_address`, `pinterest_address`, `linkedin_address`, `tumblr_address`, `flickr_address`, `created_at`, `updated_at`, `index_page_below_top_employes_ad`, `above_footer_ad`, `dashboard_page_ad`, `cms_page_ad`, `listing_page_vertical_ad`, `listing_page_horizontal_ad`, `nocaptcha_sitekey`, `nocaptcha_secret`, `facebook_app_id`, `facebeek_app_secret`, `google_app_id`, `google_app_secret`, `twitter_app_id`, `twitter_app_secret`, `paypal_account`, `paypal_client_id`, `paypal_secret`, `paypal_live_sandbox`, `[1;31mstripe[m_key`, `[1;31mstripe[m_secret`, `bank_details`, `listing_age`, `country_specific_site`, `is_paypal_active`, `is_bank_transfer_active`, `is_jobseeker_package_active`, `is_[1;31mstripe[m_active`, `is_slider_active`, `mailchimp_api_key`, `mailchimp_list_name`, `mailchimp_list_id`, `is_company_package_active`, `is_payu_active`, `payu_money_mode`, `payu_money_key`, `salt`, `check_time`, `ganalytics`, `google_tag_manager_for_body`, `google_tag_manager_for_head`, `username_jobg8`, `password_jobg8`, `accountnumber_jobg8`, `auto_approval_company`, `auto_approval_job`, `razorpay_key`, `razorpay_secret`, `is_razorpay_active`, `paytm_merchant_key`, `paytm_merchant_id`, `paytm_website`, `paytm_industry_type`, `paytm_channel_id`, `is_paytm_active`, `paystack_key`, `paystack_secret`, `is_paystack_active`) VALUES
+[35mdocumentation/assets/css/styles.css[m[36m:[m[32m612[m[36m:[m.table-[1;31mstripe[md > tbody > tr:nth-of-type(odd) {
+Binary file [35mdocumentation/assets/plugins/bootstrap/css/bootstrap-grid.css.map[m matches
+Binary file [35mdocumentation/assets/plugins/bootstrap/css/bootstrap-reboot.css.map[m matches
+[35mdocumentation/assets/plugins/bootstrap/css/bootstrap.css[m[36m:[m[32m1570[m[36m:[m.table-[1;31mstripe[md tbody tr:nth-of-type(odd) {
+[35mdocumentation/assets/plugins/bootstrap/css/bootstrap.css[m[36m:[m[32m1740[m[36m:[m.table-dark.table-[1;31mstripe[md tbody tr:nth-of-type(odd) {
+[35mdocumentation/assets/plugins/bootstrap/css/bootstrap.css[m[36m:[m[32m5041[m[36m:[m@-webkit-keyframes progress-bar-[1;31mstripe[ms {
+[35mdocumentation/assets/plugins/bootstrap/css/bootstrap.css[m[36m:[m[32m5050[m[36m:[m@keyframes progress-bar-[1;31mstripe[ms {
+[35mdocumentation/assets/plugins/bootstrap/css/bootstrap.css[m[36m:[m[32m5089[m[36m:[m.progress-bar-[1;31mstripe[md {
+[35mdocumentation/assets/plugins/bootstrap/css/bootstrap.css[m[36m:[m[32m5095[m[36m:[m  -webkit-animation: progress-bar-[1;31mstripe[ms 1s linear infinite;
+[35mdocumentation/assets/plugins/bootstrap/css/bootstrap.css[m[36m:[m[32m5096[m[36m:[m  animation: progress-bar-[1;31mstripe[ms 1s linear infinite;
+Binary file [35mdocumentation/assets/plugins/bootstrap/css/bootstrap.css.map[m matches
+[35mdocumentation/assets/plugins/bootstrap/css/bootstrap.min.css[m[36m:[m[32m6[m[36m:[m */:root{--blue:#007bff;--indigo:#6610f2;--purple:#6f42c1;--pink:#e83e8c;--red:#dc3545;--orange:#fd7e14;--yellow:#ffc107;--green:#28a745;--teal:#20c997;--cyan:#17a2b8;--white:#fff;--gray:#6c757d;--gray-dark:#343a40;--primary:#007bff;--secondary:#6c757d;--success:#28a745;--info:#17a2b8;--warni
